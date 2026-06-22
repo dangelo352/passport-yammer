@@ -5,10 +5,10 @@
   "keywords": ["passport", "yammer", "auth", "authn", "authentication", "identity"],
   "repository": {
     "type": "git",
-    "url": "git://github.com/jaredhanson/passport-yammer.git"
+    "url": "https://github.com/jaredhanson/passport-yammer.git"
   },
   "bugs": {
-    "url": "http://github.com/jaredhanson/passport-yammer/issues"
+    "url": "https://github.com/jaredhanson/passport-yammer/issues"
   },
   "author": {
     "name": "Jared Hanson",
